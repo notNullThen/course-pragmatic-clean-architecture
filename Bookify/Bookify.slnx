@@ -1,5 +1,6 @@
 <Solution>
   <Folder Name="/src/">
+    <Project Path="Bookify.Api/Bookify.Api.csproj" Id="67f3541c-8e30-4a13-8ba1-de9c74f68062" />
     <Project Path="Bookify.Application/Bookify.Application.csproj" Id="5fbd4fc9-017d-45d0-b9cd-40bf56edb5a7" />
     <Project Path="Bookify.Domain/Bookify.Domain.csproj" Id="5c4db998-4336-42ba-afa8-eb97af81cf93" />
     <Project Path="Bookify.Infrastructure/Bookify.Infrastructure.csproj" Id="82acf528-0329-459d-ad5d-ef33302097c5" />
