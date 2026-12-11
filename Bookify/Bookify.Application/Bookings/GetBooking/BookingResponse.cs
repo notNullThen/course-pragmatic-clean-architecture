@@ -1,6 +1,6 @@
 ﻿namespace Bookify.Application.Bookings.GetBooking;
 
-internal sealed class BookingResponse
+public sealed class BookingResponse
 {
     public Guid Id { get; init; }
 
