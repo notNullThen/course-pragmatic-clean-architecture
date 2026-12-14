@@ -1,3 +1,4 @@
+using Bookify.Api.Extensions;
 using Bookify.Application;
 using Bookify.Infrastructure;
 
@@ -20,6 +21,8 @@ if (app.Environment.IsDevelopment())
     {
         options.SwaggerEndpoint("/openapi/v1.json", "Bookify.Api v1");
     });
+
+    app.ApplyMigrations();
 }
 
 app.UseHttpsRedirection();
