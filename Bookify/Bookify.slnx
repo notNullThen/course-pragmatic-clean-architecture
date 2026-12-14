@@ -6,4 +6,7 @@
     <Project Path="Bookify.Infrastructure/Bookify.Infrastructure.csproj" Id="82acf528-0329-459d-ad5d-ef33302097c5" />
   </Folder>
   <Folder Name="/test/" />
+  <Project Path="docker-compose.dcproj">
+    <Build />
+  </Project>
 </Solution>
