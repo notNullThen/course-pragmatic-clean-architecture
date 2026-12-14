@@ -5,7 +5,6 @@ services:
       - ASPNETCORE_HTTP_PORTS=8080
       - ASPNETCORE_HTTPS_PORTS=8081
       - ASPNETCORE_HTTPS_PORT=5001
-      - "ConnectionStrings__Database=Host=bookify-db;Port=5432;Database=bookify;Username=postgres;Password=${BOOKIFY_DB_PASSWORD:?Set BOOKIFY_DB_PASSWORD}"
     ports:
       - "8080"
       - "5001:8081"
