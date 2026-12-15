@@ -23,6 +23,8 @@ if (app.Environment.IsDevelopment())
     });
 
     app.ApplyMigrations();
+
+    app.SeedData();
 }
 
 app.UseHttpsRedirection();
